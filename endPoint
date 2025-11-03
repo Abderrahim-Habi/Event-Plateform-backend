@@ -1,0 +1,66 @@
+## Create Event 
+POST /api/v1/events
+Request Body: Event
+
+## List Events
+GET /api/v1/events
+
+# Retreive Event 
+GET /api/v1/events/{event_id}
+
+## Update Event 
+PUT /api/v1/events/{event_id}
+Request Body: Event
+
+## Delete Event 
+DELETE /api/v1/events/{event_id}
+
+## Valid Ticket 
+POST /api/v1/event/{event_id}/ticket-validations
+
+## List Ticket Validations
+GET /api/v1/event/{event_id}/ticket-validations
+
+## List Ticket Sales 
+GET /api/v1/events/{event_id}/tickets
+
+## Retreive Ticket Sale
+GET /api/v1/events/{event_id}/tickets/{ticket_id}
+
+## Partial Update  // to cancel ticket change status to canceld
+PATCH /api/v1/events/{event_id}/tickets
+Request Body: Partial Ticket
+
+## List Ticket Type
+GET /api/v1/events/{event_id}/ticket-types
+
+## Retreive Ticket Type
+GET /api/v1/events/{event_id}/ticket-types/{ticket_type_id}
+
+## Partial Update Ticket Type
+PATCH /api/v1/events/{event_id}/ticket-types/{ticket_type_id}
+Request Body: Partial Ticket Type 
+
+## Delete Ticket Type
+DELETE /api/v1/events/{event_id}/ticket-types/{ticket_type_id}
+
+## Search Published Event (support filtring pagination search ...)
+GET /api/v1/published-events 
+
+## Retreive Published Event
+GET /api/v1/published-event/{published_event_id}
+
+## Purchase Ticket 
+POST /api/published-event/{published_event_id}/ticket-types/{ticket_types_id}
+
+## List Tickets (for user)
+GET /api/v1/tickets
+
+## Retreive Ticket (for user)
+GET /api/v1/tickets/{ticket_id}
+
+## Retreive Ticket QR Code
+GET /api/v1/tickets/{ticket_id}/qr-codes
+
+## List Events for staff same as organizer just use auth or jwt to identifie user
+## TODO: Dedicated endpoint for report data
